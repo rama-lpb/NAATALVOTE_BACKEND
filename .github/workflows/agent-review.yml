@@ -26,7 +26,7 @@ jobs:
       pull-requests: read
     steps:
       # Base de confiance seulement : aucun script ni dépendance provenant de la PR.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.pull_request.base.sha || github.sha }}
           fetch-depth: 0
